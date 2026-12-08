@@ -24,7 +24,7 @@
 		"@sveltejs/kit": "^2.70.3",
 		"@sveltejs/vite-plugin-svelte": "^7.3.3",
 		"@unocss/extractor-svelte": "^66.13.1",
-		"@unocss/preset-attributify": "^66.13.0",
+		"@unocss/preset-attributify": "^66.13.1",
 		"@unocss/reset": "^66.13.0",
 		"eslint": "^10.16.0",
 		"eslint-plugin-format": "^2.0.1",
